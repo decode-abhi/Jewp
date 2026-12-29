@@ -1,6 +1,0 @@
-fastapi
-uvicorn[standard]
-asyncpg
-python-multipart
-itsdangerous
-python-dotenv
